@@ -27,6 +27,10 @@ https://creativecommons.org/publicdomain/zero/1.0/
 
 Grab3D • исходные модели героев и животных
 Пропорции, одежда, мимика, анимация поз, материалы и детали доработаны для игры.
+Портреты Ильи и Саши перенесены из Portrait.html, предоставленного автором.
+Оба лица построены на основе Human Head. Для Godot заново подготовлены
+мимика, линия шеи, волосы, щетина, зубы и материалы кожи.
+  https://grab3d.com/models/anatomy/human-head/
   https://grab3d.com/models/characters/man-base-character/
   https://grab3d.com/models/characters/hiker/
   https://grab3d.com/models/animals/red-deer-stag/
