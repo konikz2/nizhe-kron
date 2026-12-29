@@ -1,0 +1,113 @@
+НИЖЕ КРОН
+Пролог • 13 июля 2015 года
+
+Замысел, герои, события и исходные диалоги принадлежат автору сценария игры.
+Пролог заканчивается в момент крушения.
+
+Разработка с помощью Codex
+Сценарная адаптация, игровой код, сборка локаций и режиссура от первого лица.
+Для проекта созданы рельеф, дом, предметы, одежда и аксессуары, вывески, карты,
+маски материалов, эффекты воды, огня и атмосферы, анимация и интерфейс.
+Геометрия самолёта, вороны, гор и фонаря перенесена из ранней анимации проекта.
+Русские голоса Саши и Ильи синтезированы специально для персонажей.
+Записи для звукового окружения и реплик созданы с OpenAI Sound. В игре также
+используются программный синтез шумов и пространственная обработка звука.
+
+Движок
+Godot 4.5.1 • https://godotengine.org/
+Текст лицензии MIT и уведомления о сторонних компонентах находятся в Licenses.
+
+Шрифты
+Golos Text, Lora, Oswald. Лицензии SIL Open Font License в папке Licenses.
+
+Трёхмерные модели и материалы
+Исходные модели людей, животных и предметов распространяются авторами под CC0.
+Лицензия CC0 касается соответствующих исходных материалов.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Grab3D • герои, базовая походка и животные
+Пропорции, одежда, мимика, анимация поз, материалы и детали доработаны для игры.
+  https://grab3d.com/models/characters/man-base-character/
+  https://grab3d.com/models/characters/hiker/
+  https://grab3d.com/models/animals/red-deer-stag/
+  https://grab3d.com/models/animals/fox/
+  https://grab3d.com/models/animals/rabbit/
+
+Poly Haven • мебель, реквизит, камни и растения
+Материалы некоторых исходных моделей содержат карты поверхности авторов.
+Лицензия и авторы приведены на страницах коллекции.
+  https://polyhaven.com/license
+  https://polyhaven.com/a/alarm_clock_01
+  https://polyhaven.com/a/all_purpose_cleaner
+  https://polyhaven.com/a/barrel_03
+  https://polyhaven.com/a/binoculars
+  https://polyhaven.com/a/book_encyclopedia_set_01
+  https://polyhaven.com/a/cassette_player
+  https://polyhaven.com/a/celandine_01
+  https://polyhaven.com/a/dead_tree_trunk
+  https://polyhaven.com/a/desk_lamp_arm_01
+  https://polyhaven.com/a/dining_table
+  https://polyhaven.com/a/electric_stove
+  https://polyhaven.com/a/fern_02
+  https://polyhaven.com/a/food_apple_01
+  https://polyhaven.com/a/garden_gloves_01
+  https://polyhaven.com/a/grass_medium_01
+  https://polyhaven.com/a/grass_medium_02
+  https://polyhaven.com/a/hamburger_buns
+  https://polyhaven.com/a/hanging_industrial_lamp
+  https://polyhaven.com/a/industrial_wall_lamp
+  https://polyhaven.com/a/Lantern_01
+  https://polyhaven.com/a/mantel_clock_01
+  https://polyhaven.com/a/metal_jerrycan_green
+  https://polyhaven.com/a/metal_jug
+  https://polyhaven.com/a/nettle_plant
+  https://polyhaven.com/a/painted_wooden_bench
+  https://polyhaven.com/a/painted_wooden_cabinet
+  https://polyhaven.com/a/painted_wooden_chair_01
+  https://polyhaven.com/a/painted_wooden_chair_02
+  https://polyhaven.com/a/painted_wooden_nightstand
+  https://polyhaven.com/a/painted_wooden_shelves
+  https://polyhaven.com/a/pine_roots
+  https://polyhaven.com/a/plastic_thermos
+  https://polyhaven.com/a/plunger
+  https://polyhaven.com/a/portable_generator
+  https://polyhaven.com/a/pot_enamel_01
+  https://polyhaven.com/a/potted_plant_02
+  https://polyhaven.com/a/rock_moss_set_01
+  https://polyhaven.com/a/rock_moss_set_02
+  https://polyhaven.com/a/Rockingchair_01
+  https://polyhaven.com/a/root_cluster_01
+  https://polyhaven.com/a/rubber_boots
+  https://polyhaven.com/a/rubber_duck_toy
+  https://polyhaven.com/a/russian_food_cans_01
+  https://polyhaven.com/a/rusted_spade_01
+  https://polyhaven.com/a/Shelf_01
+  https://polyhaven.com/a/shrub_02
+  https://polyhaven.com/a/small_wooden_table_01
+  https://polyhaven.com/a/sofa_02
+  https://polyhaven.com/a/tea_set_01
+  https://polyhaven.com/a/throw_pillows_01
+  https://polyhaven.com/a/tree_stump_01
+  https://polyhaven.com/a/tree_stump_02
+  https://polyhaven.com/a/vintage_cabinet_01
+  https://polyhaven.com/a/vintage_day_bed
+  https://polyhaven.com/a/vintage_electric_kettle
+  https://polyhaven.com/a/vintage_flashlight
+  https://polyhaven.com/a/vintage_suitcase
+  https://polyhaven.com/a/vintage_wooden_drawer_01
+  https://polyhaven.com/a/watering_can_metal_01
+  https://polyhaven.com/a/weed_plant_02
+  https://polyhaven.com/a/wicker_basket_01
+  https://polyhaven.com/a/wine_bottles_01
+  https://polyhaven.com/a/wooden_axe_02
+  https://polyhaven.com/a/wooden_bowl_01
+  https://polyhaven.com/a/wooden_broom
+  https://polyhaven.com/a/wooden_bucket_01
+  https://polyhaven.com/a/wooden_crate_01
+  https://polyhaven.com/a/wooden_cutting_board
+  https://polyhaven.com/a/wooden_ladder_02
+  https://polyhaven.com/a/wooden_picnic_table
+  https://polyhaven.com/a/wooden_spoon
+  https://polyhaven.com/a/wooden_stool_01
+  https://polyhaven.com/a/wooden_table_02
+  https://polyhaven.com/a/yellow_onion
