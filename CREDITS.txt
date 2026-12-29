@@ -25,7 +25,7 @@ Golos Text, Lora, Oswald. Лицензии SIL Open Font License в папке L
 Лицензия CC0 касается соответствующих исходных материалов.
 https://creativecommons.org/publicdomain/zero/1.0/
 
-Grab3D • герои, базовая походка и животные
+Grab3D • исходные модели героев и животных
 Пропорции, одежда, мимика, анимация поз, материалы и детали доработаны для игры.
   https://grab3d.com/models/characters/man-base-character/
   https://grab3d.com/models/characters/hiker/
